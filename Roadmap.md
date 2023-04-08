@@ -9,6 +9,8 @@ The upcoming release will include the following features and improvements:
 
 ### Template CLI Options
 * Add CLI option to include Sentry.io APM integration
+* Add CLI option to include Docker files.
+* Add CLI option to include README file.
 
 ### Performance Improvements
 * Utilize `record` and `sealed` classes for memory and performance optimization.
