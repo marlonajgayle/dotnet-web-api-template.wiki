@@ -5,7 +5,8 @@ The upcoming release will include the following features and improvements:
 
 ### General Improvements
 * Add Localization and Internationalization
-* Add Password complexity validation module
+* Add Password complexity validation using validator extension
+* Add BackgroundService using HostedService
 
 ### Template CLI Options
 * Add CLI option to include Sentry.io APM integration
