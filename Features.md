@@ -1,5 +1,3 @@
-# Dotnet Web API Solution Template Features
-
 ### API COntroller
 
 ### API Versioning
